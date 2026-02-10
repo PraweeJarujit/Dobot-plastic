@@ -1,0 +1,13 @@
+{
+    "roi_top": 50,
+    "roi_bottom": 450,
+    "roi_left": 282,
+    "roi_right": 413,
+    "min_area": 800,
+    "max_area": 6000,
+    "sat_min": 80,
+    "min_ratio": 56,
+    "max_ratio": 77,
+    "oy_border": 18,
+    "yg_border": 35
+}
